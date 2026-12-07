@@ -1,0 +1,29 @@
+{
+  "model": "logreg",
+  "params": {
+    "C": 0.1
+  },
+  "test_metrics": {
+    "n": 5869,
+    "yes_rate": 0.537,
+    "precision_yes": 0.753,
+    "recall_yes": 0.569,
+    "f1_yes": 0.648,
+    "roc_auc": 0.743,
+    "pr_auc": 0.752
+  },
+  "features": [
+    "prior_mi_visits",
+    "months_since_prev_visit",
+    "past_return_rate",
+    "regions_played_before",
+    "shows_in_visit",
+    "set_length",
+    "played_venue_before",
+    "log_listeners",
+    "plays_per_listener",
+    "main_region",
+    "season",
+    "top_genre"
+  ]
+}
